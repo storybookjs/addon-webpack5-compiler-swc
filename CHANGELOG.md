@@ -1,5 +1,11 @@
 # @storybook/addon-webpack5-compiler-swc
 
+## 4.0.7
+
+### Patch Changes
+
+- [#35](https://github.com/storybookjs/addon-webpack5-compiler-swc/pull/35) [`9f99579`](https://github.com/storybookjs/addon-webpack5-compiler-swc/commit/9f99579d81a30ed28d735f4a2b84dad09e64dcf1) Thanks [@valentinpalkovic](https://github.com/valentinpalkovic)! - Allow Storybook 11.1 prereleases in the `storybook` peer dependency range.
+
 ## 4.0.6
 
 ### Patch Changes
